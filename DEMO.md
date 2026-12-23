@@ -6,4 +6,4 @@
 4. (2:00-2:40) Show the 6h+ log excerpt (heartbeats) and `reports/morning-report.md` with real PR links.
 5. (2:40-3:00) Open one PR: green checks, Sonar gate passed.
 
-Submission checklist: public repo created *during* the hackathon, README, SonarQube link, >=6h run log (`logs/night-crew.log`), video, feedback form, X + LinkedIn posts tagging Sonar, Future AGI, WeMakeDevs, star the Omega repo.
+Submission checklist: public repo created *during* the hackathon, README, SonarQube link, >=6h run log (`runs/night-crew.log`), video, feedback form, X + LinkedIn posts tagging Sonar, Future AGI, WeMakeDevs, star the Omega repo.

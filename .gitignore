@@ -1,6 +1,4 @@
 node_modules/
 state/
-logs/
-reports/
 workdir/
 .env

@@ -35,7 +35,7 @@ npm install
 cp .env.example .env     # fill in SONAR_TOKEN, SONAR_PROJECT_KEY, GITHUB_REPO, TIRION_CMD
 git clone https://github.com/ramrajsingh/a2a-inspector workdir/target   # your fork; never employer code
 set -a; . ./.env; set +a
-npm start                # runs for NIGHT_HOURS (default 8), logs to logs/night-crew.log
+npm start                # runs for NIGHT_HOURS (default 8), logs to runs/night-crew.log
 ```
 
 Morning: open `reports/morning-report.md` (also regenerated each sweep; `npm run report` rebuilds it from the journal).

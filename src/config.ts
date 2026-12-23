@@ -35,7 +35,7 @@ export function loadConfig(env: NodeJS.ProcessEnv = process.env): Config {
     sweepPauseMin: num("SWEEP_PAUSE_MIN", 15),
     fixerTimeoutMin: num("FIXER_TIMEOUT_MIN", 20),
     stateDir: env.STATE_DIR ?? "./state",
-    logDir: env.LOG_DIR ?? "./logs",
+    logDir: env.LOG_DIR ?? "./runs",
     reportDir: env.REPORT_DIR ?? "./reports",
     dryRun: env.DRY_RUN === "1"
   };
