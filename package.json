@@ -1,0 +1,21 @@
+{
+  "name": "tech-debt-night-crew",
+  "version": "0.1.0",
+  "description": "A small crew of Omega agents that pays down SonarQube tech debt overnight, built with Tirion.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "engines": { "node": ">=22.18.0" },
+  "scripts": {
+    "start": "node src/main.ts",
+    "report": "node src/main.ts --report-only",
+    "test": "node --test \"test/*.test.ts\"",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@future-agi/omega-core": "^1.9.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}
